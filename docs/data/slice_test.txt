@@ -1,0 +1,16 @@
+start state [2.0, 1.0, 0.0]
+nose camera state/type/index [5.0, 5.0, 16.0]
+left_gear camera state/type/index [5.0, 5.0, 17.0]
+right_gear camera state/type/index [5.0, 5.0, 18.0]
+left_wing camera state/type/index [5.0, 5.0, 19.0]
+right_wing camera state/type/index [5.0, 5.0, 20.0]
+rear camera state/type/index [5.0, 5.0, 21.0]
+belly camera state/type/index [5.0, 5.0, 22.0]
+picture difference external vs cockpit 89.0
+to external 1285 ms, back to cockpit 867 ms, pilot-view frames lost 16
+to external 1154 ms, back to cockpit 750 ms, pilot-view frames lost 17
+to external 1200 ms, back to cockpit 812 ms, pilot-view frames lost 17
+to external 1229 ms, back to cockpit 747 ms, pilot-view frames lost 17
+to external 1295 ms, back to cockpit 723 ms, pilot-view frames lost 17
+to external 1220 ms, back to cockpit 808 ms, pilot-view frames lost 16
+end state [2.0, 1.0, 0.0] exceptions []

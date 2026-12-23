@@ -1,0 +1,7 @@
+label,fps,frame_p95_ms,sim_cpu_pct,companion_cpu_pct,gpu_pct,vram_mb,sim_ram_mb,companion_ram_mb,free_ram_mb
+cockpit_companion_off,16.0,133,33.9,0.0,80,2761,3735,0,926
+second_window_640x480,9.7,190,25.8,0.0,80,2761,4271,0,634
+cockpit_second_window_plus_companion,9.7,188,37.0,3.3,83,2715,4465,91,394
+run2_companion_off,17.0,128,34.7,0.0,89,2759,4180,26,862
+run2_companion_on,16.4,111,38.6,11.6,80,2762,4197,134,871
+run2_verified_idle,17.1,123,28.3,12.3,89,2704,4109,98,962

@@ -1,0 +1,7 @@
+jpeg KB 57 displays 2
+in flight 1, sent at up to 30/s: sim 17.2 fps | EFB 9.6/s, delay p50/p95 104/144 ms | EFB 9.7/s, delay p50/p95 104/144 ms
+in flight 2, sent at up to 30/s: sim 16.1 fps | EFB 12.3/s, delay p50/p95 45/118 ms | EFB 12.1/s, delay p50/p95 45/124 ms
+in flight 3, sent at up to 30/s: sim 15.9 fps | EFB 10.3/s, delay p50/p95 42/82 ms | EFB 11.5/s, delay p50/p95 42/70 ms
+in flight 2, sent at up to 15/s: sim 16.5 fps | EFB 7.7/s, delay p50/p95 63/123 ms | EFB 11.1/s, delay p50/p95 61/83 ms
+in flight 1, sent at up to 30/s: sim 16.8 fps | EFB 9.2/s, delay p50/p95 105/144 ms | EFB 9.4/s, delay p50/p95 105/145 ms
+exceptions []

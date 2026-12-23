@@ -1,0 +1,5 @@
+sim windows ['Microsoft Flight Simulator - 1.40.4.0']
+camera state 2.0 on ground 1.0
+run 1: 13.3 fps, frame p95 115 ms, GPU 66%, VRAM 2676 MB, sim CPU 32%
+run 2: 13.9 fps, frame p95 105 ms, GPU 63%, VRAM 2633 MB, sim CPU 32%
+run 3: 13.3 fps, frame p95 117 ms, GPU 64%, VRAM 2675 MB, sim CPU 32%
